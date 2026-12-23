@@ -12,7 +12,7 @@
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^6.5.1",
     "daisyui": "^4.9.0",
-    "npm-check-updates": "^19.1.2",
+    "npm-check-updates": "^23.1.0",
     "tailwindcss": "^3.4.1",
     "webpack": "^5.105.0",
     "webpack-bundle-tracker": "^3.1.0",
